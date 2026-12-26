@@ -2,7 +2,7 @@
 
 ## Tools & benchmarks · [@formalaudit](https://github.com/formalaudit)
 
-- **SpecCone** ([formalaudit/speccone](https://github.com/formalaudit/speccone)) runs audits from the command line or GitHub Actions and reports findings in SARIF.
+- **SpecCone** ([formalaudit/speccone](https://github.com/formalaudit/speccone)) runs audits from the command line, MCP, or GitHub Actions and reports findings in SARIF.
 - **PaperSpecDrift-Bench** ([formalaudit/paperspecdrift-bench](https://github.com/formalaudit/paperspecdrift-bench)) tests whether checkers notice when a paper and its formalization make different claims.
 
 ## Selected formalizations in pure math and TCS
@@ -20,7 +20,7 @@
 
 ## Browse tagged public repositories by topic
 
-[Pure math (363)](https://github.com/zxcipo753?tab=repositories&q=topic%3Apure-math) · [Theoretical computer science (87)](https://github.com/zxcipo753?tab=repositories&q=topic%3Atcs) · [Lean 4 (82)](https://github.com/zxcipo753?tab=repositories&q=topic%3Alean4)  
-[Graph theory (167)](https://github.com/zxcipo753?tab=repositories&q=topic%3Agraph-theory) · [Combinatorics (223)](https://github.com/zxcipo753?tab=repositories&q=topic%3Acombinatorics) · [Geometry (70)](https://github.com/zxcipo753?tab=repositories&q=topic%3Ageometry) · [Number theory (30)](https://github.com/zxcipo753?tab=repositories&q=topic%3Anumber-theory)  
+[Pure math (372)](https://github.com/zxcipo753?tab=repositories&q=topic%3Apure-math) · [Theoretical computer science (89)](https://github.com/zxcipo753?tab=repositories&q=topic%3Atcs) · [Lean 4 (82)](https://github.com/zxcipo753?tab=repositories&q=topic%3Alean4)  
+[Graph theory (168)](https://github.com/zxcipo753?tab=repositories&q=topic%3Agraph-theory) · [Combinatorics (224)](https://github.com/zxcipo753?tab=repositories&q=topic%3Acombinatorics) · [Geometry (71)](https://github.com/zxcipo753?tab=repositories&q=topic%3Ageometry) · [Number theory (30)](https://github.com/zxcipo753?tab=repositories&q=topic%3Anumber-theory)  
 [Constraint satisfaction (13)](https://github.com/zxcipo753?tab=repositories&q=topic%3Aconstraint-satisfaction) · [Complexity theory (31)](https://github.com/zxcipo753?tab=repositories&q=topic%3Acomplexity-theory) · [Dynamical systems (23)](https://github.com/zxcipo753?tab=repositories&q=topic%3Adynamical-systems)  
-[Machine learning (12)](https://github.com/zxcipo753?tab=repositories&q=topic%3Amachine-learning) · [Development & coursework (14)](https://github.com/zxcipo753?tab=repositories&q=topic%3Adeveloper-tools)
+[Machine learning (12)](https://github.com/zxcipo753?tab=repositories&q=topic%3Amachine-learning) · [PDE (3)](https://github.com/zxcipo753?tab=repositories&q=topic%3Apde) · [Probability (17)](https://github.com/zxcipo753?tab=repositories&q=topic%3Aprobability)
