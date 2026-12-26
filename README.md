@@ -1,8 +1,5 @@
 # Qian Peng
 
-Pure mathematics, theoretical computer science, and Lean 4 formal verification.
-I write formal proofs and build tools to check that the theorem in code matches the one in the paper.
-
 ## Tools & benchmarks · [@formalaudit](https://github.com/formalaudit)
 
 - **SpecCone** ([formalaudit/speccone](https://github.com/formalaudit/speccone)) runs audits from the command line or GitHub Actions and reports findings in SARIF.
