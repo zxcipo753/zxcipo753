@@ -21,7 +21,7 @@ I write formal proofs and build tools to check that the theorem in code matches 
 | [Bounded-degree Cutting Planes refutations for tractable finite-domain CSPs](https://github.com/zxcipo753/csp-cutting-planes) | [What the proof checks](https://github.com/zxcipo753/csp-cutting-planes#what-the-proof-checks) |
 | [Exact diameter of binary multithreaded programs](https://github.com/zxcipo753/binary-multithreaded-program-diameter) | [What to inspect](https://github.com/zxcipo753/binary-multithreaded-program-diameter#what-to-inspect) |
 
-## Browse all 464 original public repositories by topic
+## Browse tagged public repositories by topic
 
 [Pure math (363)](https://github.com/zxcipo753?tab=repositories&q=topic%3Apure-math) · [Theoretical computer science (87)](https://github.com/zxcipo753?tab=repositories&q=topic%3Atcs) · [Lean 4 (82)](https://github.com/zxcipo753?tab=repositories&q=topic%3Alean4)  
 [Graph theory (167)](https://github.com/zxcipo753?tab=repositories&q=topic%3Agraph-theory) · [Combinatorics (223)](https://github.com/zxcipo753?tab=repositories&q=topic%3Acombinatorics) · [Geometry (70)](https://github.com/zxcipo753?tab=repositories&q=topic%3Ageometry) · [Number theory (30)](https://github.com/zxcipo753?tab=repositories&q=topic%3Anumber-theory)  
