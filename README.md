@@ -3,8 +3,6 @@
 I study graph coloring, discrete geometry, and the complexity of constraint satisfaction.
 I write proofs in Lean 4 and build tools to check that the theorem in the code matches the one in the paper.
 
-我研究图染色、离散几何和约束满足问题，也写工具核对论文和 Lean 里的定理表述。
-
 ## Tools & benchmarks · [@formalaudit](https://github.com/formalaudit)
 
 - **SpecCone** ([formalaudit/speccone](https://github.com/formalaudit/speccone)) runs audits from the command line or GitHub Actions and reports findings in SARIF.
