@@ -1,7 +1,7 @@
 # Qian Peng
 
-I study graph coloring, discrete geometry, and the complexity of constraint satisfaction.
-I write proofs in Lean 4 and build tools to check that the theorem in the code matches the one in the paper.
+Pure mathematics, theoretical computer science, and Lean 4 formal verification.
+I write formal proofs and build tools to check that the theorem in code matches the one in the paper.
 
 ## Tools & benchmarks · [@formalaudit](https://github.com/formalaudit)
 
